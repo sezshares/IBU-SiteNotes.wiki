@@ -14,7 +14,7 @@ No individual adjustments (I can't add on just rental car etc)
 
 You can add items - Phone, laptop, camera and video camera.
 
-Didn't seem to receive a confirmation email...
+~~Didn't seem to receive a confirmation email...~~ Email finally showed up on 18 October (nearly a week after testing. Not sure if a deploy fixed the issue.)
 
 Didn't see logins available for the staging backend.
 
@@ -67,6 +67,5 @@ When doing pre-existing medical change or remove continue for the assess button 
 We declare a Healix score (should we add an i info button hover?)
 
 We show additional premium but don't update the policy details to show it included and called out. You need to accept first. Maybe a small visual improvement?
-
 
 
